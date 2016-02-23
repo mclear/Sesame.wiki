@@ -11,6 +11,14 @@ Windows 7, 8, 8.1 or 10
 .Net 4.5 (included with Windows 8.1 or higher) https://www.microsoft.com/en-au/download/details.aspx?id=40779
 Visual C++ Redistributable Packages for Visual Studio 2013 https://www.microsoft.com/en-au/download/details.aspx?id=4078
 
+Tested reader units include:
+
+ACS ACR122U
+
+HID OMNIKEY 6321
+
+HID OMNIKEY 5021
+
 ## **Installation Instructions:**
 
 There are three seperate parts to this, if any fails then you will need to check that you have the dependencies correctly installed and are running programs in Administrator mode where applicable.
